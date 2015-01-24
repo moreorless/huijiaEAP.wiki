@@ -4,7 +4,8 @@
 
 2. 使用markdown-pdf, https://github.com/alanshaw/markdown-pdf
 
-> 先转换成html，然后调用phandomjs，生成pd
+> 先转换成html，然后调用phandomjs，生成pdf
+
 > 可以通过重写css文件控制页面样式。
 
 ## pandoc方案 (备选方案)
